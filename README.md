@@ -4,9 +4,9 @@
 
 > Neumorphism UI. Simple app. Lightweight music player for Android.
 
-[Version](https://img.shields.io/badge/version-1.2-9670f7)
-[Platform](https://img.shields.io/badge/platform-Android-609bfa)
-[Size](https://img.shields.io/badge/size-~3_MB-48bfd3)
+![Version](https://img.shields.io/badge/version-1.2-9670f7)
+![Platform](https://img.shields.io/badge/platform-Android-609bfa)
+![Size](https://img.shields.io/badge/size-~3_MB-48bfd3)
 
 ## About
 
