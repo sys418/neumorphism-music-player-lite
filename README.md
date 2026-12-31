@@ -1,64 +1,56 @@
 # Music Player
 
-![Cover](cover.jpg)
+> Feel every song, softly. Soft pastel neumorphism music player for Android.
 
-> Neumorphism UI. Simple app. Lightweight music player for Android.
-
-![Version](https://img.shields.io/badge/version-1.2-9670f7)
-![Platform](https://img.shields.io/badge/platform-Android-609bfa)
-![Size](https://img.shields.io/badge/size-~3_MB-48bfd3)
+![Version](https://img.shields.io/badge/version-1.0-f48fb1)
+![Platform](https://img.shields.io/badge/platform-Android-ba68c8)
+![Size](https://img.shields.io/badge/size-lightweight-f8bbd0)
 
 ## About
 
-Music Player is a simple music player with Neumorphism UI for Android.
+Music Player is a calm offline music player with a soft pastel
+neumorphism design. Open the app and your local songs are scanned
+automatically into a clean list. Tap any song to play it on the
+Now Playing screen with a spinning cover.
 
-Open the app, play your local music. It scans your songs automatically and shows them in a clean list. Tap any song to play it on the Playing Now screen with big cover art, play / pause, next, previous, and seek bar.
+Built on Android's built-in MediaPlayer, no heavy player library,
+so the app stays small and fast, even on low-end phones.
+No ads, no account, no internet needed.
 
-Made to be fast, even on low-end phones. Small size, low RAM.
+## Screenshots
+
+<img src="screenshot-01-playlist.png" width="220" alt="Playlist"> <img src="screenshot-02-now-playing.png" width="220" alt="Now Playing"> <img src="screenshot-03-settings.png" width="220" alt="Settings">
 
 ## Info
 
 | Detail | Info |
 | --- | --- |
-| Version | 1.2 |
-| Platform | Android |
+| Version | 1.0 |
+| Platform | Android 7.0+ |
 | Mode | Offline |
-| Size | ~3 MB |
+| Engine | Android built-in MediaPlayer |
 
 ## Features
 
-- **Favorites** - Tap the love icon to save your favorite songs.
-- **Search** - Find songs fast by title or artist.
-- **Shuffle & Repeat** - Shuffle your queue, repeat all, or repeat one.
-- **Queue** - See what is playing next.
-- **Lyrics** - Read synced lyrics while your song plays.
-- **Playback Speed** - Play from 0.5x to 2.0x.
-- **Sleep Timer** - Stops automatically after 15, 30, 45, or 60 minutes.
-- **Equalizer** - Adjust bass and treble. Presets: Normal, Bass Boost, Treble, Vocal, Rock, Pop, Jazz, Dangdut.
+- **Playlist** - Local songs, fast search, favorites, mini player.
+- **Now Playing** - Spinning cover, Up Next queue, shuffle and repeat.
+- **Equalizer** - 5-band EQ with presets, Bass Boost, 3D sound, Reverb.
+- **Lyrics** - Synced lyrics from .lrc, .txt, or MP3 tags.
+- **Speed & Pitch** - Slow down or speed up without ruining the voice.
+- **Sleep Timer** - With a gentle fade-out.
+- **Headset** - Wired headset auto-play: plug in to play, unplug to pause.
+- **Notification** - Playback control from notification and lock screen.
 
-
-## What's New - 1.2
-
-Favorites now update instantly, smoother list scrolling, and faster search.
-
-New: Queue, Lyrics, Playback Speed, and Sleep Timer.
-
-**Playing Now** - Big cover art, song title, and artist. Simple controls for play, pause, next, previous, and seek.
-
-**My Music List** - All your local songs in one clean list. Fast scroll, instant search, tap the love icon to save favorites.
-
-**Equalizer** - Simple sliders to adjust the sound to your taste.
-
-`Clean` `Simple` `Lightweight`
-
-## Tech
-
-- Android native audio engine
-- Neumorphism UI, soft shadows, pastel gradient
-- Offline-first, local files only
+`Clean` `Soft` `Lightweight`
 
 ## Download
 
-**[⬇ Download APK v1.2](https://github.com/sys418/neumorphism-music-player-lite/releases)**
+**[⬇ Download APK v1.0](https://github.com/sys418/neumorphism-music-player-lite/releases/latest)**
 
-> Music Player v1.2 - ~3 MB
+> Music Player v1.0 - Android 7.0 or newer
+
+## Credits
+
+Made by **GuanYin** — https://www.guanyinlite.my.id
+
+<a href="https://guanyinlite.my.id/donate.html"><img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F_Donate-Support_the_project-ff3b30?style=for-the-badge" alt="Donate"></a>
