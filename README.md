@@ -2,7 +2,7 @@
 
 > Feel every song, softly. Soft pastel neumorphism music player for Android.
 
-![Version](https://img.shields.io/badge/version-1.0-f48fb1)
+![Version](https://img.shields.io/badge/version-1.1-f48fb1)
 ![Platform](https://img.shields.io/badge/platform-Android-ba68c8)
 ![Size](https://img.shields.io/badge/size-lightweight-f8bbd0)
 
@@ -25,7 +25,7 @@ No ads, no account, no internet needed.
 
 | Detail | Info |
 | --- | --- |
-| Version | 1.0 |
+| Version | 1.1 |
 | Platform | Android 7.0+ |
 | Mode | Offline |
 | Engine | Android built-in MediaPlayer |
@@ -45,9 +45,9 @@ No ads, no account, no internet needed.
 
 ## Download
 
-**[⬇ Download APK v1.0](https://github.com/sys418/neumorphism-music-player-lite/releases/latest)**
+**[⬇ Download APK v1.1](https://github.com/sys418/neumorphism-music-player-lite/releases/latest)**
 
-> Music Player v1.0 - Android 7.0 or newer
+> Music Player v1.1 - Android 7.0 or newer
 
 ## Credits
 
